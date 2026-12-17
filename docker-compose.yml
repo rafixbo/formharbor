@@ -1,0 +1,16 @@
+services:
+  formharbor:
+    image: ghcr.io/rafixbo/formharbor:latest
+    build: .
+    container_name: formharbor
+    restart: unless-stopped
+    ports:
+      - "4330:4330"
+    environment:
+      PORT: "4330"
+      FORMHARBOR_DATA: /data/formharbor.json
+    volumes:
+      - formharbor-data:/data
+
+volumes:
+  formharbor-data:

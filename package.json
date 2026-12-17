@@ -1,0 +1,20 @@
+{
+  "name": "formharbor",
+  "version": "1.0.0",
+  "description": "Self-hosted form and survey platform: visual builder, conditional logic, response inbox, analytics, webhooks and exports in one zero-dependency app.",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "formharbor": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "demo": "node src/cli.js demo",
+    "seed": "node src/cli.js seed",
+    "test": "node --test test/*.test.js",
+    "lint": "node scripts/lint.js"
+  }
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FormHarbor — self-hosted forms &amp; surveys</title>
+<meta name="description" content="FormHarbor is a self-hosted form and survey platform: visual builder, conditional logic, response inbox, analytics, webhooks and exports. Unlimited forms and responses on your own server.">
+<meta name="theme-color" content="#0e7490">
+<meta property="og:title" content="FormHarbor — self-hosted forms &amp; surveys">
+<meta property="og:description" content="Unlimited forms and responses on your own server. Visual builder, logic, analytics, webhooks, exports. Zero dependencies.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('fh-theme'); } catch (e) {}
+    var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="app" aria-live="polite"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="demo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
